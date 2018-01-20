@@ -1,1 +1,0 @@
-This is the page where all the processes for the construction phase will be
