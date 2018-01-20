@@ -1,1 +1,0 @@
-This is the place where all the processes for the transition phase will be
